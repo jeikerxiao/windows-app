@@ -1,2 +1,31 @@
-# windows-app
-windows-app
+# 办公效率
+- uTools -  搜索集成工具
+- Everything - 文件搜索
+- WGestures - 全局鼠标手势
+- Obsidian - 双链笔记本
+- Sublime Text - 笔记本
+- 坚果云 - 同步云笔记
+- 百度云 - 文件下载
+- Free Download Manager - 下载软件
+- Snipaste - 截图工具
+- PixPin - 截图+OCR
+
+# 开发工具
+- Clash for Window - 科学上网
+- GitHub Desktop - Git 图形工具
+- Docker Desktop - 容器工具
+- 命令行工具：
+	- MobaXterm
+	- FinalShell
+	- Xshell
+- 开发工具：
+	- IdealU - java 开发
+	- CLion - C 开发
+	- PyCharm - python开发
+	- Visual Studio Code - h5轻量级开发工具
+	- WebStrom - h5开发
+	- Navicat - 数据库工具
+	- RedisInsight - Redis 缓存工具
+- 接口工具
+	- Postman
+	- Apifox 
