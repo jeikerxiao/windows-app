@@ -1,5 +1,5 @@
 # 办公效率
-- uTools -  搜索集成工具
+- [uTools](https://www.u-tools.cn/) -  搜索集成工具
 - Everything - 文件搜索
 - WGestures - 全局鼠标手势
 - Obsidian - 双链笔记本
