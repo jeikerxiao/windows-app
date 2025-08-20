@@ -10,21 +10,27 @@
 - [PixPin](https://pixpin.cn/) - 截图+OCR
 
 # 开发工具
-- Clash for Window - 科学上网
-- GitHub Desktop - Git 图形工具
-- Docker Desktop - 容器工具
+- 科学上网
+    - [Clash](https://github.com/clashdownload/Clash)  科学上网
 - 命令行工具：
 	- MobaXterm
 	- FinalShell
 	- Xshell
 - 开发工具：
-	- IdealU - java 开发
-	- CLion - C 开发
-	- PyCharm - python开发
-	- Visual Studio Code - h5轻量级开发工具
-	- WebStrom - h5开发
+	- [Visual Studio Code](https://code.visualstudio.com/) - 开发工具
+	- [Intellij IDEA](https://www.jetbrains.com/idea/) - java 开发
+	- [CLion](https://www.jetbrains.com/clion/) - C 开发
+	- [PyCharm](https://www.jetbrains.com/pycharm/) - python开发
+	- [WebStrom](https://www.jetbrains.com/webstorm/) - h5开发
 	- Navicat - 数据库工具
-	- RedisInsight - Redis 缓存工具
+	- RedisInsight - Redis 工具
+- 版本管理
+    - [GitHub Desktop](https://github.com/apps/desktop) - Git 图形工具
+    - [Git](https://git-scm.com/)
+    - [TortoiseSVN](https://tortoisesvn.net/)
 - 接口工具
-	- Postman
-	- Apifox 
+	- [Postman](https://www.postman.com/)
+	- [Apifox](https://apifox.com/) 
+- 虚拟环境
+	- [Docker](https://www.docker.com/)
+	- [vmware workstation](https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion)
