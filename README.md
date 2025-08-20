@@ -1,14 +1,13 @@
 # 办公效率
 - [uTools](https://www.u-tools.cn/) -  搜索集成工具
-- Everything - 文件搜索
-- WGestures - 全局鼠标手势
-- Obsidian - 双链笔记本
-- Sublime Text - 笔记本
-- 坚果云 - 同步云笔记
-- 百度云 - 文件下载
-- Free Download Manager - 下载软件
-- Snipaste - 截图工具
-- PixPin - 截图+OCR
+- [Everything](https://www.voidtools.com/zh-cn/) - 文件搜索
+- [WGestures](https://www.yingdev.com/projects/wgestures) - 全局鼠标手势
+- [Obsidian](https://obsidian.md/) - 双链笔记本
+- [Notion](https://www.notion.com/)
+- [Sublime Text](https://www.sublimetext.com/) - 笔记本
+- [坚果云](https://www.jianguoyun.com/) - 同步云笔记
+- [百度网盘](https://pan.baidu.com/) - 文件下载
+- [PixPin](https://pixpin.cn/) - 截图+OCR
 
 # 开发工具
 - Clash for Window - 科学上网
