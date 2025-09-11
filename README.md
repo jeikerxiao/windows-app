@@ -1,15 +1,20 @@
 # 办公效率
-- [uTools](https://www.u-tools.cn/) -  搜索集成工具
-- [Everything](https://www.voidtools.com/zh-cn/) - 文件搜索
-- [WGestures](https://www.yingdev.com/projects/wgestures) - 全局鼠标手势
-- [Obsidian](https://obsidian.md/) - 双链笔记本
-- [Notion](https://www.notion.com/)
-- [Sublime Text](https://www.sublimetext.com/) - 笔记本
-- [坚果云](https://www.jianguoyun.com/) - 同步云笔记
-- [百度网盘](https://pan.baidu.com/) - 文件下载
-- [PixPin](https://pixpin.cn/) - 截图+OCR
+- 系统增强
+	- [uTools](https://www.u-tools.cn/) -  搜索集成工具
+	- [Everything](https://www.voidtools.com/zh-cn/) - 文件搜索
+	- [WGestures](https://www.yingdev.com/projects/wgestures) - 全局鼠标手势
+    - [PixPin](https://pixpin.cn/) - 截图+OCR
+- 笔记本
+	- [Obsidian](https://obsidian.md/) - 双链笔记本
+	- [Notion](https://www.notion.com/)
+- 文件同步
+	- [坚果云](https://www.jianguoyun.com/) - 同步云笔记
+	- [百度网盘](https://pan.baidu.com/) - 文件下载
 
 # 开发工具
+- 编辑工具
+	- [NotePad++](https://notepad-plus-plus.org/) NotePad++ 编辑
+ 	- [Sublime Text](https://www.sublimetext.com/) - 笔记本
 - 科学上网
     - [Clash](https://github.com/clashdownload/Clash)  科学上网
 - 命令行工具：
