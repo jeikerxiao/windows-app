@@ -18,9 +18,9 @@
 - 科学上网
     - [Clash](https://github.com/clashdownload/Clash)  科学上网
 - 命令行工具：
-	- MobaXterm
-	- FinalShell
-	- Xshell
+	- [MobaXterm](https://mobaxterm.mobatek.net/)
+	- [FinalShell](https://www.hostbuf.com/)
+	- [Xshell](https://www.xshell.com/zh/xshell/)
 - 开发工具：
 	- [Visual Studio Code](https://code.visualstudio.com/) - 开发工具
 	- [Intellij IDEA](https://www.jetbrains.com/idea/) - java 开发
